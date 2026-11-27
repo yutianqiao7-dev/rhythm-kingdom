@@ -1,0 +1,266 @@
+{
+ "kitten_up": {
+  "w": 380,
+  "h": 480
+ },
+ "kitten_down": {
+  "w": 285,
+  "h": 446
+ },
+ "kitten_miss": {
+  "w": 402,
+  "h": 412
+ },
+ "dough": {
+  "w": 218,
+  "h": 181
+ },
+ "dough_pink": {
+  "w": 254,
+  "h": 211
+ },
+ "bread": {
+  "w": 213,
+  "h": 189
+ },
+ "bread_heart": {
+  "w": 212,
+  "h": 191
+ },
+ "dough_splat": {
+  "w": 274,
+  "h": 154
+ },
+ "hopper": {
+  "w": 343,
+  "h": 520
+ },
+ "basket": {
+  "w": 392,
+  "h": 284
+ },
+ "conveyor_x": {
+  "w": 460,
+  "h": 300
+ },
+ "robot_ready": {
+  "w": 343,
+  "h": 393
+ },
+ "robot_swing": {
+  "w": 408,
+  "h": 379
+ },
+ "robot_miss": {
+  "w": 291,
+  "h": 340
+ },
+ "alien_ready": {
+  "w": 351,
+  "h": 359
+ },
+ "alien_swing": {
+  "w": 378,
+  "h": 360
+ },
+ "alien_cheer": {
+  "w": 362,
+  "h": 400
+ },
+ "rock1": {
+  "w": 257,
+  "h": 142
+ },
+ "rock2": {
+  "w": 257,
+  "h": 142
+ },
+ "ball": {
+  "w": 175,
+  "h": 172
+ },
+ "ball_star": {
+  "w": 262,
+  "h": 249
+ },
+ "hen_idle": {
+  "w": 322,
+  "h": 384
+ },
+ "hen_sing": {
+  "w": 420,
+  "h": 384
+ },
+ "hen_oops": {
+  "w": 326,
+  "h": 384
+ },
+ "rooster_idle": {
+  "w": 325,
+  "h": 459
+ },
+ "rooster_sing": {
+  "w": 389,
+  "h": 472
+ },
+ "rooster_glare": {
+  "w": 364,
+  "h": 459
+ },
+ "ninja_idle": {
+  "w": 293,
+  "h": 291
+ },
+ "ninja_left": {
+  "w": 227,
+  "h": 283
+ },
+ "ninja_right": {
+  "w": 227,
+  "h": 285
+ },
+ "ninja_both": {
+  "w": 331,
+  "h": 297
+ },
+ "ninja_miss": {
+  "w": 237,
+  "h": 293
+ },
+ "peach": {
+  "w": 274,
+  "h": 254
+ },
+ "pumpkin": {
+  "w": 282,
+  "h": 269
+ },
+ "daikon": {
+  "w": 252,
+  "h": 281
+ },
+ "watermelon": {
+  "w": 264,
+  "h": 292
+ },
+ "frog_idle": {
+  "w": 161,
+  "h": 193
+ },
+ "frog_jump": {
+  "w": 196,
+  "h": 209
+ },
+ "frog_miss": {
+  "w": 225,
+  "h": 205
+ },
+ "boss_idle": {
+  "w": 166,
+  "h": 187
+ },
+ "boss_croak": {
+  "w": 151,
+  "h": 210
+ },
+ "lily": {
+  "w": 186,
+  "h": 131
+ },
+ "lotus": {
+  "w": 176,
+  "h": 144
+ },
+ "penguin_idle": {
+  "w": 178,
+  "h": 214
+ },
+ "penguin_pose": {
+  "w": 178,
+  "h": 214
+ },
+ "penguin_blink": {
+  "w": 180,
+  "h": 222
+ },
+ "bear_count": {
+  "w": 139,
+  "h": 206
+ },
+ "bear_hai": {
+  "w": 144,
+  "h": 207
+ },
+ "bear_sneeze": {
+  "w": 139,
+  "h": 201
+ },
+ "camera": {
+  "w": 132,
+  "h": 203
+ },
+ "rabbit_up": {
+  "w": 176,
+  "h": 310
+ },
+ "rabbit_down": {
+  "w": 235,
+  "h": 269
+ },
+ "rabbit_miss": {
+  "w": 206,
+  "h": 258
+ },
+ "teacher_idle": {
+  "w": 214,
+  "h": 157
+ },
+ "teacher_step": {
+  "w": 160,
+  "h": 188
+ },
+ "teacher_step2": {
+  "w": 161,
+  "h": 187
+ },
+ "teacher_glare": {
+  "w": 148,
+  "h": 143
+ },
+ "partner_idle": {
+  "w": 105,
+  "h": 176
+ },
+ "partner_knead": {
+  "w": 149,
+  "h": 169
+ },
+ "partner_ouch": {
+  "w": 116,
+  "h": 168
+ },
+ "usu_kine": {
+  "w": 138,
+  "h": 170
+ },
+ "mochi": {
+  "w": 118,
+  "h": 96
+ },
+ "student_idle": {
+  "w": 252,
+  "h": 188
+ },
+ "student_step": {
+  "w": 239,
+  "h": 212
+ },
+ "student_miss": {
+  "w": 245,
+  "h": 206
+ },
+ "usu": {
+  "w": 258,
+  "h": 272
+ }
+}

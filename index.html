@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>リズム王国</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; height: 100%; background: #1d1838; overflow: hidden; touch-action: none; -webkit-user-select: none; user-select: none; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #2b2350; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script src="js/audio.js"></script>
+<script src="js/music.js"></script>
+<script src="js/music2.js"></script>
+<script src="js/music3.js"></script>
+<script src="js/sfx2.js"></script>
+<script src="js/gfx.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/games/bakery.js"></script>
+<script src="js/games/rally.js"></script>
+<script src="js/games/chorus.js"></script>
+<script src="js/games/ninja.js"></script>
+<script src="js/games/remix.js"></script>
+<script src="js/games/frog.js"></script>
+<script src="js/games/photo.js"></script>
+<script src="js/games/mochi.js"></script>
+<script src="js/games/crab.js"></script>
+<script src="js/games/remix2.js"></script>
+<script src="js/scenes.js"></script>
+<script>
+  (async () => {
+    App.init();
+    App.set({ draw(g) { g.fillStyle = '#2b2350'; g.fillRect(0, 0, W, H); } });
+    try { await Promise.race([Promise.all([document.fonts.load('400 40px "Dela Gothic One"'), document.fonts.load('900 40px "M PLUS Rounded 1c"'), document.fonts.load('800 40px "M PLUS Rounded 1c"')]), new Promise(r => setTimeout(r, 2500))]); } catch (e) {}
+    App.set(new TitleScene());
+  })();
+</script>
+</body>
+</html>
