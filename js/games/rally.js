@@ -201,8 +201,7 @@ function Rally() {
     let rp = 'robot_ready', rsy = 1 - 0.03 * Math.abs(Math.sin(beat * Math.PI + 0.5)), rrot = 0;
     if (ms >= 0 && ms < 0.9) { rp = 'robot_miss'; rrot = Math.sin(ms * 25) * 0.04 * (1 - ms); }
     else if (rs >= 0 && rs < 0.28) rp = 'robot_swing';
-    // swing の絵はラケットが外側なので反転して宇宙人側で打つ
-    spr(g, rp, 1035, 598 + bobR, { scale: 0.72, sy: rsy, rot: rrot, flip: rp === 'robot_swing' });
+    spr(g, rp, 1035, 598 + bobR, { scale: 0.72, sy: rsy, rot: rrot });
 
     // 球
     for (const sh of S.shots) {
